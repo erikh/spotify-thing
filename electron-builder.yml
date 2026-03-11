@@ -1,0 +1,35 @@
+appId: com.erikh.spotifyd
+productName: Spotifyd
+copyright: Copyright © 2026 erikh
+
+directories:
+  output: dist
+
+files:
+  - main.js
+  - preload.js
+  - icons/**
+  - package.json
+
+linux:
+  target:
+    - target: AppImage
+      arch:
+        - arm64
+        - x64
+    - target: deb
+      arch:
+        - arm64
+        - x64
+    - target: pacman
+      arch:
+        - arm64
+        - x64
+  category: Audio
+  icon: icons
+  desktop:
+    Name: Spotifyd
+    Comment: Spotify Web Player
+    Categories: Audio;Music;Player;
+    Keywords: spotify;music;streaming;
+    StartupWMClass: spotifyd
